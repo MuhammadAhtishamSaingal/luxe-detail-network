@@ -1,0 +1,2 @@
+import {MessageCircle} from "lucide-react";import {whatsappUrl,defaultWhatsappMessage} from "@/lib/whatsapp";
+export function FloatingWhatsApp(){return <a href={whatsappUrl(defaultWhatsappMessage())} target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" className="fixed bottom-20 right-4 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl transition hover:-translate-y-1 md:bottom-6 md:right-6" title="Chat With Us on WhatsApp"><MessageCircle size={29}/></a>}

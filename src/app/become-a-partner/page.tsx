@@ -1,0 +1,3 @@
+import type {Metadata} from "next";import {PartnerForm} from "@/components/forms/partner-form";
+export const metadata:Metadata={title:"Become a Detailing Partner",description:"Submit a detailing partner inquiry to Luxe Detail Network."};
+export default function Page(){return <main className="bg-slate-50 py-14"><div className="max-shell grid gap-10 lg:grid-cols-[.7fr_1.3fr]"><div><p className="eyebrow">Partner network</p><h1 className="mt-4 text-5xl font-bold text-slate-900">Grow Your Detailing Business With Us.</h1><p className="mt-5 text-lg leading-8 text-slate-600">Connect with vehicle owners looking for detailing services in your local service area.</p></div><PartnerForm/></div></main>}

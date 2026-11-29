@@ -1,0 +1,2 @@
+import { PackageConfig } from "@/config/services";
+export function packagePrice(p:PackageConfig,length?:number){if(p.pricingType==="fixed"&&p.startingPrice) return `Starting at $${p.startingPrice.toLocaleString()}`; if(p.pricingType==="per-foot"&&p.basePrice!==undefined&&p.perFoot!==undefined&&(p.basePrice||p.perFoot)) {if(length) return `Estimated $${(p.basePrice+p.perFoot*length).toLocaleString()}`; return "Request a Custom Quote";} return "Request a Custom Quote"}
